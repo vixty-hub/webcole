@@ -1,0 +1,133 @@
+#caixa1 {
+
+    position:absolute;  
+
+    top: 5%;                     /*On comença la caixa respecte el marge superior*/
+
+    left: 5%;                    /*On comença la caixa respecte el marge esquerra*/
+
+    width: 10%;                  /*Amplada de la caixa*/
+
+    height: 90%;                 /*Alçada de la caixa*/
+
+    background-color: #ff00841a; /*Color de fons semitransparent de la caixa*/  
+
+    font-family: sans-serif;     /*Font de lletra que conté la caixa*/
+
+    font-size: 1.0vw;            /*Mida de lletra que conté la caixa Viewport Sized Typography autoescalable*/
+
+    font-weight: bold;           /*Estil negreta del text que conté la caixa*/
+
+    text-align: justify;         /*Alineació del text que conté la caixa*/
+
+    color: rgb(0, 0, 0);                /*Color del text que conté la caixa*/
+
+}
+
+#caixa2 {
+
+    position:absolute;
+
+    top: 5%;
+
+    left: 17%;
+
+    width: 80%;
+
+    height: 20%;
+
+    background-color: rgba(155, 238, 171, 0.9);
+
+    font-family: sans-serif;
+
+    font-size: 1.0vw;
+
+    font-weight: bold;
+
+    text-align: justify;
+
+    color: rgb(0, 0, 0);
+
+    border: 5px solid rgb(255, 255, 255);
+
+    border-radius: 25px;    
+
+}
+
+#caixa3 {
+
+    position:absolute;
+
+    top: 27%;
+
+    left: 17%;
+
+    width: 30%;
+
+    height: 68%;
+
+    background-color: rgba(165, 207, 209, 0.9);
+
+    font-family: sans-serif;
+
+    font-size: 1.0vw;
+
+    font-weight: bold;
+
+    text-align: justify;
+
+    color: rgb(0, 0, 0);
+
+}
+
+#caixa4 {
+
+    position:absolute;
+
+    top: 27%;
+
+    left: 49%;
+
+    width: 48%;
+
+    height: 120%;
+
+    background-color: rgba(220, 221, 236, 0.9);
+
+    font-family: sans-serif;
+
+    font-size: 1.0vw;%
+
+    font-weight: bold;
+
+    text-align: justify;
+
+    color: rgb(0, 0, 0);
+
+}
+#caixa5 {
+
+    position:absolute;
+
+    top: 100%;
+
+    left: 8%;
+%;
+
+    width: 35%;
+
+    height: 67%;
+
+    background-color: rgba(255, 253, 182, 0.9);
+
+    font-family: sans-serif;
+
+    font-size: 1.0vw;
+
+    font-weight: bold;
+
+    text-align: justify;
+
+    color: black;
+
+}
